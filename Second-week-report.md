@@ -1,5 +1,3 @@
-# Second week report
-
 ## What's done this week far
 
 1. Conversion from RGB to YCbCr implemented as a first stage of JPEG algorithm
@@ -11,6 +9,5 @@
 * Refactor the code for binarization
 
 ## Current output
-
-https://raw.githubusercontent.com/MATF-RS19/RS029-image-processing/master/outputs/binarization.png
-https://raw.githubusercontent.com/MATF-RS19/RS029-image-processing/master/outputs/ycbcr.jpeg
+![The product of algorithm for binarization of an image.]( https://raw.githubusercontent.com/MATF-RS19/RS029-image-processing/master/outputs/binarization.png)
+![The result of RGB to YCbCr conversion](https://raw.githubusercontent.com/MATF-RS19/RS029-image-processing/master/outputs/ycbcr.jpeg)
