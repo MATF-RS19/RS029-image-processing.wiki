@@ -6,7 +6,7 @@
 ## Plan for the next week
 
 * Continue with GUI improvements
-* Finish that (goddam) JPEG compression
+* Finish the JPEG compression
 * Continue with research of applications of fuzzy logic in image processing
 
 ## Current output
