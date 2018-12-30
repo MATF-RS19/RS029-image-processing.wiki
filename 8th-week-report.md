@@ -11,8 +11,10 @@
 ## Current output
 
 Original image:
-![Original image](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/cars.jpg)
+![Original image](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/blackboard.jpg)
 Kmeans output - 4 colors:
 ![Kmeans output - 4 colors](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/kmeans_output_4.png)
+Original image:
+![Original image](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/cars.jpg)
 Kmeans output - 10 colors:
 ![Kmeans output - 10 colors](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/kmeans_output_10.png)
