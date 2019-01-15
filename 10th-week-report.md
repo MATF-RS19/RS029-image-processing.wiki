@@ -41,8 +41,11 @@ Output: ![HE output](https://github.com/MATF-RS19/RS029-image-processing/blob/ma
 
 Mean adjust:
 
-Input: ![mean adjust output](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/woman.jpeg)
-Output: ![mena adjust output](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/mean_adjust.jpg)
+Input: 
+![mean adjust output](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/woman.jpeg)
+
+Output: 
+![mena adjust output](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/mean_adjust.jpg)
 
 Color image enhancement using fuzzy logic:
 
@@ -68,5 +71,6 @@ Fuzzy grayscale technique:
 
 Input: 
 ![input](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/storm_trooper.jpg)
-Output: 
+
+Output:
 ![fuzzy grayscale output](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/fuzzy_enhancement.jpg)
