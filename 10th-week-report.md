@@ -23,8 +23,11 @@ Output: ![color complement](https://github.com/MATF-RS19/RS029-image-processing/
 
 Grayscale negative:
 
-Input: ![input negative grayscale](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/poumons.jpg)
-Output: ![grayscale negative output ](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/negative.jpg)
+Input: 
+![input negative grayscale](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/poumons.jpg)
+
+Output: 
+![grayscale negative output ](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/negative.jpg)
 
 Color negative:
 
@@ -60,3 +63,10 @@ HE with restoring brightness:
 
 Input: ![HE restoring brightness input](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/tree.jpg)
 Output: ![HE restoring brightness output](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/HE_brightness.jpg)
+
+Fuzzy grayscale technique:
+
+Input: 
+![input](https://github.com/MATF-RS19/RS029-image-processing/blob/master/images/storm_trooper.jpg)
+Output: 
+![fuzzy grayscale output](https://github.com/MATF-RS19/RS029-image-processing/blob/master/outputs/fuzzy_enhancement.jpg)
